@@ -25,9 +25,11 @@ submitBtn.onclick = () => {
   document.getElementById("player-form").style.display = "none";
   gameDiv.style.display = "block";
 
+  // ✅ MUST SET THESE BEFORE MESSAGE
   current = "x";
   currentName = player1;
 
+  // ✅ MUST BE IMMEDIATE
   message.textContent = `${currentName}, you're up`;
 };
 
